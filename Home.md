@@ -1,26 +1,3 @@
 Welcome to the terraform-provider-keboola wiki!
 
-#### `keboola_transformation_bucket`
-
-A transformation bucket is an organisational grouping of transformations.
-
-```
-
-resource "keboola_transformation_bucket" "foo" {
-  name              = "Foo"
-  description       = "This is a Foo bucket."
-}
-
-```
-
-#### `keboola_transformation`
-
-```
-
-resource "keboola_transformation" "bar" {
-  bucket_id         = "${keboola_transformation_bucket.terraform_test_bucket.id}"
-  name              = "Bar"
-  description       = "This is a Bar transformation."
-  backend           = "snowflake"
-  type              = "simple"
-}
+This page serves as a reference guide for all available resources and options for the Keboola Terraform provider. If you're looking for Terraform information, please refer to the [Terraform documentation](https://www.terraform.io/docs/index.html) instead.
